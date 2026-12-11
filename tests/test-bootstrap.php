@@ -109,16 +109,17 @@ class BootstrapTest extends WP_UnitTestCase {
 
 
 	/**
-	 * Gitea is self-hosted: public host comes from the configured server option.
+	 * A configured server option alone must not be trusted for every repo;
+	 * only hosts derived from registered repos are added.
 	 */
-	public function test_set_credential_hosts_adds_configured_server_host() {
+	public function test_set_credential_hosts_does_not_add_unscoped_server_host() {
 		update_site_option('git_updater', ['gitea_server' => 'https://gitea.example.com']);
 
 		$hosts = (new Bootstrap())->set_credential_hosts([], [], []);
 
 		delete_site_option('git_updater');
 
-		$this->assertContains('gitea.example.com', $hosts['gitea']);
+		$this->assertNotContains('gitea.example.com', $hosts['gitea'] ?? []);
 	}
 
 	public function test_set_credential_hosts_adds_enterprise_host_from_registered_repo() {

@@ -260,14 +260,6 @@ class Bootstrap {
 	public function set_credential_hosts( $hosts, $installed_apis, $repos ) {
 		$hosts['gitea'] = $hosts['gitea'] ?? [];
 
-		$options = get_site_option( 'git_updater', [] );
-		if ( ! empty( $options['gitea_server'] ) ) {
-			$host = wp_parse_url( $options['gitea_server'], PHP_URL_HOST );
-			if ( ! empty( $host ) ) {
-				$hosts['gitea'][] = (string) $host;
-			}
-		}
-
 		foreach ( $repos as $repo ) {
 			if ( ! isset( $repo->git ) || 'gitea' !== $repo->git ) {
 				continue;
