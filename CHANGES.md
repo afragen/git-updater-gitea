@@ -1,4 +1,6 @@
 [unreleased]
+
+#### 2.9.1 / 2026-12-12
 * security: treat a missing privacy flag as unknown (`null`) rather than public, matching Git Updater's fail-closed privacy gate
 * security: stop adding the unscoped `gitea_server` host to every credential-host check; only registered repo hosts are authorized
 * fix PHP 8.5 deprecation — cast the remote-install options key to string so a null repo no longer triggers the null-offset deprecation
