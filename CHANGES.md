@@ -1,5 +1,11 @@
 [unreleased]
 
+#### 2.9.1 / 2026-12-12
+* security: treat a missing privacy flag as unknown (`null`) rather than public, matching Git Updater's fail-closed privacy gate
+* security: stop adding the unscoped `gitea_server` host to every credential-host check; only registered repo hosts are authorized
+* fix PHP 8.5 deprecation — cast the remote-install options key to string so a null repo no longer triggers the null-offset deprecation
+* ci: add PHP 8.6 to the test matrix and a PHP 8.5/8.6 deprecation check (`bin/check-php-deprecations.sh`)
+
 #### 2.9.0 / 2026-11-20
 * read `tags` and `newest_tag` from the repo cache in `construct_download_link()` so non-fetch callers resolve the correct download endpoint even when the repo object has not been hydrated by a fetch (requires Git Updater 14.4+)
 * fix `construct_download_link()` returning an empty download link when no release asset is found, failing the update instead of falling back to unbuilt tag source
