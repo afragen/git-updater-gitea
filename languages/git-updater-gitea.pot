@@ -2,40 +2,40 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: Git Updater - Gitea 2.9.0\n"
-"Report-Msgid-Bugs-To: https://github.com/afragen/git-updater-gitea/issues\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T21:18:26+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-12T18:19:22+00:00\n"
+"Project-Id-Version: Git Updater - Gitea 2.9.1\n"
+"Report-Msgid-Bugs-To: https://github.com/afragen/git-updater-gitea/issues\n"
 "X-Domain: git-updater-gitea\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: git-updater-gitea.php
+#: git-updater-gitea.php:13
 msgid "Git Updater - Gitea"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: git-updater-gitea.php
+#: git-updater-gitea.php:14
 msgid "https://github.com/afragen/git-updater-gitea"
 msgstr ""
 
 #. Description of the plugin
-#: git-updater-gitea.php
+#: git-updater-gitea.php:15
 msgid "Add Gitea hosted repositories to the Git Updater plugin."
 msgstr ""
 
 #. Author of the plugin
-#: git-updater-gitea.php
+#: git-updater-gitea.php:17
 msgid "Andy Fragen"
 msgstr ""
 
 #. translators: %s: hostname of the install source.
-#: src/Bootstrap.php:341
+#: src/Bootstrap.php:333
 #, php-format
 msgid "The install source %s is not an allowed host."
 msgstr ""
